@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Document</title>
+        <style>
+            .clock_d{
+                color: blue;
+                text-shadow: 3px 3px 3px gray;
+            }
+        </style>
+    </head>
+    <body>
+        <h3>Digital Clock</h3>
+        <h2 id="d_clock" class="clock_d"></h2>
+
+        <p id="msg">Lorem ipsum dolor, sit amet consectetur adipisicing elit.
+            Illo
+            molestiae, dignissimos molestias provident obcaecati voluptatum
+            cupiditate vero odit? Obcaecati autem cum voluptatibus fugit
+            perferendis sit corrupti deserunt ut, animi sunt!</p>
+        <script>
+            setTimeout(function(){
+                document.getElementById('msg').innerHTML= "Hello its Aanand";
+            },15000);
+        </script>
+
+        <script>
+      
+            function showTime(){
+      let now = new Date();
+        let time = now.toLocaleTimeString();
+        document.getElementById('d_clock').innerHTML = time;
+        setInterval(showTime,1000);
+            }
+            showTime();
+
+       
+
+    </script>
+    </body>
+</html>
